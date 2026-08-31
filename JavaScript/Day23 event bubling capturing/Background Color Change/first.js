@@ -1,0 +1,53 @@
+// const red = document.getElementById("red");
+// const blue = document.getElementById("blue");
+// const orange = document.getElementById("orange");
+// const green = document.getElementById("green");
+// const purple = document.getElementById("purple");
+// const body = document.body;
+
+// red.addEventListener("click",()=>{
+//     body.style.backgroundColor = 'red';
+// });
+
+// blue.addEventListener("click",()=>{
+//     body.style.backgroundColor = 'blue';
+// });
+
+// orange.addEventListener("click",()=>{
+//     body.style.backgroundColor = 'orange';
+// });
+
+// green.addEventListener("click",()=>{
+//     body.style.backgroundColor = 'green';
+// });
+
+// purple.addEventListener("click",()=>{
+//     body.style.backgroundColor = 'purple';
+// });
+
+// *********************************************************************
+
+// const buttons = document.querySelectorAll("button");
+// const body = document.body;
+
+// buttons.forEach((button)=>{
+//     button.addEventListener("click",()=>{
+//         body.style.backgroundColor = button.id;
+//     });
+// });
+
+// *********************************************************************
+
+// event deligation -> uper jo code me multiple addEvent listner add ho rahe the 
+// abb sirf ek he add hoga,this is  power of event deligation
+
+const root = document.getElementById("root");
+
+root.addEventListener('click',()=>{
+    // console.log(event.target.id);
+    // if condition isliye lgai kyuki h1 heading pr click krne pr color black ho jata tha isliye vaha se event listner hta diya
+    if(event.target.tagName == 'BUTTON'){
+        document.body.style.backgroundColor = event.target.id;
+    }
+    
+})
